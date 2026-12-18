@@ -1,0 +1,7 @@
+# create env
+conda create -n fmri python=3.12 pip -y
+conda activate fmri
+python -m pip install "nilearn[plotting]" nibabel matplotlib numpy ipykernel
+python -m ipykernel install --user --name fmri --display-name "Python (fmri)"
+
+
